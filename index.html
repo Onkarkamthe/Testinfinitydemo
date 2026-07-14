@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Prevent mobile zoom and ensure stable layout -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="description" content="Infinity Unisex Salon — Shikrapur's most premium salon. Expert hair, skin & beauty treatments. Book your luxury experience today.">
+    <meta name="keywords" content="luxury salon pune, hair salon Shikrapur, beauty lounge pune, bridal makeup pune, hair color pune">
+    <title>Infinity Unisex Salon | Luxury Salon · Shikrapur, Pune</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- PAGE LOADER -->
+    <div id="loader">
+        <div class="ldr-brand">
+            <div class="ldr-name">Infinity</div>
+            <div class="ldr-sub">Unisex Salon &nbsp;·&nbsp; Shikrapur, Pune</div>
+        </div>
+        <div class="ldr-bar"><div class="ldr-fill"></div></div>
+    </div>
+
+    <!-- Custom cursor -->
+    <div id="cur-dot"></div>
+    <div id="cur-ring"></div>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div id="mob-menu">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#services" onclick="closeMenu()">Services</a>
+        <a href="#gallery" onclick="closeMenu()">Gallery</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+        <a href="#booking" onclick="closeMenu()" class="btn btn-primary" style="margin-top:8px;">Book Appointment</a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header id="nav">
+        <div class="wrap">
+            <div class="nav-inner">
+
+                <a href="#home" class="nav-logo">
+                    <span class="nav-logo-name">Infinity</span>
+                    <span class="nav-logo-tag">Unisex Salon</span>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-right">
+                    <a href="#booking" class="btn btn-primary">Book Now</a>
+                    <button class="hamburger" id="ham" aria-label="Menu" onclick="toggleMenu()">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" style="padding:0;">
+        <div id="hero">
+
+            <div class="hero-bg"></div>
+
+            <!-- Full-bleed hero image wrapper — covers entire hero section -->
+            <div class="hero-img-wrap">
+                <img src="assets/hero/hero-01.jpg" alt="Luxury salon interior" loading="eager">
+                <div class="hero-img-fade"></div>
+            </div>
+
+            <div class="wrap" style="width:100%; position:relative; z-index:2;">
+                <div class="hero-content">
+
+                    <div class="hero-eyebrow">Shikrapur's Premier Luxury Salon</div>
+
+                    <h1 class="hero-h1">
+                        <span class="line"><span class="li">Where Beauty</span></span>
+                        <span class="line"><span class="li gold-text"><em>Meets Luxury</em></span></span>
+                        <span class="line"><span class="li">Redefined.</span></span>
+                    </h1>
+
+                    <p class="hero-desc">
+                        Step into an experience crafted for the discerning individual. Premium treatments,
+                        expert artisans, and a sanctuary of elegance — all under one roof in Shikrapur, Pune.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#booking" class="btn btn-primary">Book Your Experience</a>
+                        <a href="#services" class="btn btn-ghost">Explore Services</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero-stats">
+                <div class="h-stat">
+                    <span class="h-stat-n gold-text">12+</span>
+                    <span class="h-stat-l">Years of<br>Excellence</span>
+                </div>
+                <div class="h-stat">
+                    <span class="h-stat-n gold-text">8,500+</span>
+                    <span class="h-stat-l">Happy<br>Clients</span>
+                </div>
+                <div class="h-stat">
+                    <span class="h-stat-n gold-text">35+</span>
+                    <span class="h-stat-l">Expert<br>Services</span>
+                </div>
+            </div>
+
+            <div class="scroll-cue">
+                <span>Scroll</span>
+                <div class="scroll-mouse"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MARQUEE TICKER -->
+    <div class="marquee-strip">
+        <div class="marquee-track" id="marqTrack">
+            <span class="m-item hi">Hair Cuts &amp; Styling <span class="m-dot"></span></span>
+            <span class="m-item">Hair Color &amp; Highlights <span class="m-dot"></span></span>
+            <span class="m-item hi">Bridal Packages <span class="m-dot"></span></span>
+            <span class="m-item">Nail Art &amp; Extensions <span class="m-dot"></span></span>
+            <span class="m-item hi">Luxury Facials <span class="m-dot"></span></span>
+            <span class="m-item">Waxing &amp; Threading <span class="m-dot"></span></span>
+            <span class="m-item hi">Head Spa &amp; Massage <span class="m-dot"></span></span>
+            <span class="m-item">Makeup &amp; Beauty <span class="m-dot"></span></span>
+            <span class="m-item hi">Keratin Treatments <span class="m-dot"></span></span>
+            <span class="m-item">Balayage &amp; Ombré <span class="m-dot"></span></span>
+            <span class="m-item hi">Hair Cuts &amp; Styling <span class="m-dot"></span></span>
+            <span class="m-item">Hair Color &amp; Highlights <span class="m-dot"></span></span>
+            <span class="m-item hi">Bridal Packages <span class="m-dot"></span></span>
+            <span class="m-item">Nail Art &amp; Extensions <span class="m-dot"></span></span>
+            <span class="m-item hi">Luxury Facials <span class="m-dot"></span></span>
+            <span class="m-item">Waxing &amp; Threading <span class="m-dot"></span></span>
+            <span class="m-item hi">Head Spa &amp; Massage <span class="m-dot"></span></span>
+            <span class="m-item">Makeup &amp; Beauty <span class="m-dot"></span></span>
+            <span class="m-item hi">Keratin Treatments <span class="m-dot"></span></span>
+            <span class="m-item">Balayage &amp; Ombré <span class="m-dot"></span></span>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+        <div class="wrap">
+            <div class="sh sh-center rv">
+                <div class="eyebrow eyebrow-center">Our Expertise</div>
+                <h2 class="h-display">Premium <em>Services</em></h2>
+                <div class="gold-rule gold-rule-center"></div>
+                <p class="section-sub" style="margin:0 auto;">From everyday elegance to extraordinary transformations — every service delivered with artistry, precision, and the finest professional products.</p>
+            </div>
+
+            <div class="services-grid">
+                <a href="#booking" class="svc-card rv d1">
+                    <div class="svc-bg-img" style="background-image:url('assets/services/service-01.jpg');"></div>
+                    <div class="svc-content">
+                        <div class="svc-icon"></div>
+                        <div class="svc-name">Hair Cuts &amp; Styling</div>
+                        <p class="svc-desc">Precision cuts tailored to your face shape, lifestyle, and personality. Includes blow-dry and style finish.</p>
+                        <div class="svc-price">₹399 <span>onwards</span></div>
+                        <div class="svc-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#booking" class="svc-card rv d2">
+                    <div class="svc-bg-img" style="background-image:url('assets/services/service-02.jpg');"></div>
+                    <div class="svc-content">
+                        <div class="svc-icon"></div>
+                        <div class="svc-name">Hair Color &amp; Highlights</div>
+                        <p class="svc-desc">Global colors, balayage, ombré, highlights and fashion shades using L'Oréal &amp; Schwarzkopf.</p>
+                        <div class="svc-price">₹999 <span>onwards</span></div>
+                        <div class="svc-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#booking" class="svc-card rv d3">
+                    <div class="svc-bg-img" style="background-image:url('assets/services/service-03.jpg');"></div>
+                    <div class="svc-content">
+                        <div class="svc-icon"></div>
+                        <div class="svc-name">Facials &amp; Skin Care</div>
+                        <p class="svc-desc">Deep-cleansing facials, hydrafacials, anti-aging treatments &amp; luxury skin rituals for radiant skin.</p>
+                        <div class="svc-price">₹799 <span>onwards</span></div>
+                        <div class="svc-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#booking" class="svc-card rv d4">
+                    <div class="svc-bg-img" style="background-image:url('assets/services/service-04.jpg');"></div>
+                    <div class="svc-content">
+                        <div class="svc-icon"></div>
+                        <div class="svc-name">Head Spa &amp; Massage</div>
+                        <p class="svc-desc">Therapeutic scalp treatment, aromatherapy head massage &amp; deep-conditioning hair spa rituals.</p>
+                        <div class="svc-price">₹599 <span>onwards</span></div>
+                        <div class="svc-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#booking" class="svc-card rv d1">
+                    <div class="svc-bg-img" style="background-image:url('assets/services/service-05.jpg');"></div>
+                    <div class="svc-content">
+                        <div class="svc-icon"></div>
+                        <div class="svc-name">Waxing &amp; Threading</div>
+                        <p class="svc-desc">Smooth, gentle hair removal with premium waxes. Full-body, face, and eyebrow shaping services.</p>
+                        <div class="svc-price">₹99 <span>onwards</span></div>
+                        <div class="svc-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#booking" class="svc-card rv d2">
+                    <div class="svc-bg-img" style="background-image:url('assets/services/service-06.jpg');"></div>
+                    <div class="svc-content">
+                        <div class="svc-icon"></div>
+                        <div class="svc-name">Makeup &amp; Beauty</div>
+                        <p class="svc-desc">Party glam, occasion makeup, HD airbrush &amp; everyday beauty looks by our certified makeup artists.</p>
+                        <div class="svc-price">₹799 <span>onwards</span></div>
+                        <div class="svc-arrow">→</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section">
+        <div class="wrap">
+            <div class="sh sh-center rv">
+                <div class="eyebrow eyebrow-center">Transformations</div>
+                <h2 class="h-display">Our <em>Gallery</em></h2>
+                <div class="gold-rule gold-rule-center"></div>
+                <p class="section-sub" style="margin:0 auto;">Real results. Real clients. See the artistry and precision that defines every transformation at Infinity Unisex Salon.</p>
+            </div>
+
+            <div class="gal-tabs rv">
+                <button class="gal-tab" onclick="switchGalTab('grid',this)">Gallery</button>
+                <button class="gal-tab" onclick="switchGalTab('ba',this)">Before &amp; After</button>
+            </div>
+
+            <div id="gal-ba" class="rv" style="display:none;">
+                <div class="ba-wrap" id="baWrap">
+                    <div class="ba-side ba-before">
+                        <img src="assets/before-after/before-01.jpg" alt="Before hair transformation" loading="lazy">
+                    </div>
+                    <div class="ba-side ba-after" id="baAfter">
+                        <img src="assets/before-after/after-01.jpg" alt="After hair transformation" loading="lazy">
+                    </div>
+                    <div class="ba-line-wrap" id="baLineWrap">
+                        <div class="ba-line-el"></div>
+                        <div class="ba-handle">⇄</div>
+                        <div class="ba-line-el"></div>
+                    </div>
+                    <span class="ba-lbl bl">Before</span>
+                    <span class="ba-lbl al">After</span>
+                </div>
+                <p style="text-align:center; font-size:11px; color:var(--muted); letter-spacing:.18em; text-transform:uppercase; margin-top:16px;">Drag to reveal the transformation</p>
+            </div>
+
+            <div id="gal-grid" class="rv" style="display:block;">
+                <div class="gal-grid">
+                    <div class="gi">
+                        <img src="assets/gallery/gallery-01.jpg" alt="Bridal makeup transformation" loading="lazy">
+                        <div class="gi-ov"><span class="gi-tag">Awards</span></div>
+                    </div>
+                    <div class="gi">
+                        <img src="assets/gallery/gallery-02.jpg" alt="Premium nail art" loading="lazy">
+                        <div class="gi-ov"><span class="gi-tag"></span></div>
+                    </div>
+                    <div class="gi">
+                        <img src="assets/gallery/gallery-03.jpg" alt="Balayage hair color" loading="lazy">
+                        <div class="gi-ov"><span class="gi-tag"></span></div>
+                    </div>
+                    <div class="gi">
+                        <img src="assets/gallery/gallery-04.jpg" alt="Luxury facial treatment" loading="lazy">
+                        <div class="gi-ov"><span class="gi-tag"></span></div>
+                    </div>
+                    <div class="gi">
+                        <img src="assets/gallery/gallery-05.jpg" alt="Keratin hair treatment" loading="lazy">
+                        <div class="gi-ov"><span class="gi-tag"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section s-dark">
+        <div class="wrap">
+            <div class="sh sh-center rv">
+                <div class="eyebrow eyebrow-center">Client Love</div>
+                <h2 class="h-display">What Our Clients <em>Say</em></h2>
+                <div class="gold-rule gold-rule-center"></div>
+            </div>
+
+            <div class="rv">
+                <div class="testi-viewport" id="testiViewport">
+                    <div class="testi-track" id="testiTrack">
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">I've been to many salons across Pune, but nothing comes close to the experience at Infinity Unisex Salon. The bridal package was absolutely flawless — I felt like a queen on my wedding day.</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">P</div><div><div class="tc-name">Priya Sharma</div><div class="tc-svc">Bridal Package</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">The balayage they did for me is honestly the best color work I've ever had. The stylist understood exactly what I wanted and the result was beyond my expectations. 10/10!</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">A</div><div><div class="tc-name">Ananya Kulkarni</div><div class="tc-svc">Balayage &amp; Highlights</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">Finally a salon in Shikrapur that feels truly luxurious. The ambiance, the products, the attention to detail — everything is on another level. My go-to for all beauty needs!</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">S</div><div><div class="tc-name">Shreya Patil</div><div class="tc-svc">Luxury Facial &amp; Nail Art</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">The team at Infinity personally consulted with me about my hair goals. The keratin treatment they did has transformed my hair completely. So smooth, so healthy — absolutely worth every rupee!</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">M</div><div><div class="tc-name">Meera Joshi</div><div class="tc-svc">Keratin Treatment</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">The head spa experience here is incredibly relaxing. Post the session, my scalp felt rejuvenated and my hair looked shinier than ever. The staff is warm, professional, and skilled.</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">R</div><div><div class="tc-name">Riya Desai</div><div class="tc-svc">Head Spa &amp; Massage</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">I've been to many salons across Pune, but nothing comes close to the experience at Infinity Unisex Salon. The bridal package was absolutely flawless — I felt like a queen on my wedding day.</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">P</div><div><div class="tc-name">Priya Sharma</div><div class="tc-svc">Bridal Package</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">The balayage they did for me is honestly the best color work I've ever had. The stylist understood exactly what I wanted and the result was beyond my expectations. 10/10!</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">A</div><div><div class="tc-name">Ananya Kulkarni</div><div class="tc-svc">Balayage &amp; Highlights</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">Finally a salon in Shikrapur that feels truly luxurious. The ambiance, the products, the attention to detail — everything is on another level. My go-to for all beauty needs!</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">S</div><div><div class="tc-name">Shreya Patil</div><div class="tc-svc">Luxury Facial &amp; Nail Art</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">The team at Infinity personally consulted with me about my hair goals. The keratin treatment they did has transformed my hair completely. So smooth, so healthy — absolutely worth every rupee!</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">M</div><div><div class="tc-name">Meera Joshi</div><div class="tc-svc">Keratin Treatment</div></div></div></div>
+                        <div class="testi-card"><span class="tc-q gold-text">"</span><p class="tc-text">The head spa experience here is incredibly relaxing. Post the session, my scalp felt rejuvenated and my hair looked shinier than ever. The staff is warm, professional, and skilled.</p><div class="tc-stars"><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span><span class="tc-star">★</span></div><div class="tc-author"><div class="tc-av">R</div><div><div class="tc-name">Riya Desai</div><div class="tc-svc">Head Spa &amp; Massage</div></div></div></div>
+                    </div>
+                </div>
+
+                <div class="testi-controls">
+                    <button class="tc-btn" onclick="pauseTesti()" title="Pause carousel">⏸</button>
+                    <div class="tc-dots" id="testiDots"></div>
+                    <button class="tc-btn" onclick="resumeTesti()" title="Play carousel">▶</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="section">
+        <div class="wrap">
+            <div class="book-grid">
+                <div class="rv">
+                    <div class="eyebrow">Appointments</div>
+                    <h2 class="h-display">Book Your<br><em>Experience</em></h2>
+                    <div class="gold-rule"></div>
+                    <p class="section-sub" style="margin-bottom:36px;">Reserve your visit online and our team will confirm your appointment via WhatsApp within 30 minutes. Walk-ins are also welcome, subject to availability.</p>
+                    <div class="book-detail"><div class="bd-icon">📍</div><div><div class="bd-lbl">Location</div><div class="bd-val">Shop No. 12, Royal Arcade,<br>Near Shikrapur Chowk, Pune – 412207</div></div></div>
+                    <div class="book-detail"><div class="bd-icon">📞</div><div><div class="bd-lbl">Phone / WhatsApp</div><div class="bd-val"><a href="tel:+918087695569">+91 80876 95569</a></div></div></div>
+                    <div class="book-detail"><div class="bd-icon">⏰</div><div><div class="bd-lbl">Working Hours</div><div class="bd-val">Monday – Saturday: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 6:00 PM</div></div></div>
+                    <div class="book-detail"><div class="bd-icon">✉️</div><div><div class="bd-lbl">Email</div><div class="bd-val"><a href="mailto:hello@infinityunisexsalon.com">hello@infinityunisexsalon.com</a></div></div></div>
+                </div>
+                <div class="rv d2">
+                    <form class="book-form" id="bookingForm" onsubmit="submitBooking(event)" novalidate>
+                        <div class="fg"><label for="b-name">Full Name</label><input class="fc" id="b-name" name="name" type="text" placeholder="Enter your full name" required autocomplete="name"></div>
+                        <div class="fg"><label for="b-gender">Gender</label><select class="fc" id="b-gender" name="gender" required onchange="updateServices()"><option value="" disabled selected>Select your gender</option><option value="Male">Male</option><option value="Female">Female</option></select><span class="gender-hint">Select your gender to view available services.</span></div>
+                        <div class="fg"><label for="b-phone">WhatsApp / Phone Number</label><input class="fc" id="b-phone" name="phone" type="tel" placeholder="Enter 10-digit mobile number" required autocomplete="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10"></div>
+                        <div class="fg"><label for="b-address">Your Address</label><input class="fc" id="b-address" name="address" type="text" placeholder="Your area / locality in Pune" required autocomplete="street-address"></div>
+                        <div class="fg"><label for="b-service">Service</label><select class="fc" id="b-service" name="service" required><option value="" disabled selected>Select gender first</option></select></div>
+                        <div class="fg-row">
+                            <div class="fg"><label for="b-date">Preferred Date</label><input class="fc" id="b-date" name="date" type="date" required></div>
+                            <div class="fg"><label for="b-time">Preferred Time</label><select class="fc" id="b-time" name="time" required><option value="" disabled selected>Select time</option><option value="9:00 AM">9:00 AM</option><option value="9:30 AM">9:30 AM</option><option value="10:00 AM">10:00 AM</option><option value="10:30 AM">10:30 AM</option><option value="11:00 AM">11:00 AM</option><option value="11:30 AM">11:30 AM</option><option value="12:00 PM">12:00 PM</option><option value="12:30 PM">12:30 PM</option><option value="1:00 PM">1:00 PM</option><option value="1:30 PM">1:30 PM</option><option value="2:00 PM">2:00 PM</option><option value="2:30 PM">2:30 PM</option><option value="3:00 PM">3:00 PM</option><option value="3:30 PM">3:30 PM</option><option value="4:00 PM">4:00 PM</option><option value="4:30 PM">4:30 PM</option><option value="5:00 PM">5:00 PM</option><option value="5:30 PM">5:30 PM</option><option value="6:00 PM">6:00 PM</option><option value="6:30 PM">6:30 PM</option><option value="7:00 PM">7:00 PM</option></select></div>
+                        </div>
+                        <div class="fg"><label for="b-note">Special Requests (Optional)</label><textarea class="fc" id="b-note" name="note" placeholder="Any specific requirements, style inspirations, or notes for our team…"></textarea></div>
+                        <p class="book-note"><strong>Note:</strong> After submitting, you'll be redirected to WhatsApp to confirm your booking with our team. We'll revert within 30 minutes during working hours.</p>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; padding:17px;"><span>📲</span> Book via WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="section s-dark">
+        <div class="wrap">
+            <div class="sh sh-center rv">
+                <div class="eyebrow eyebrow-center">Follow Our Journey</div>
+                <h2 class="h-display">On <em>Instagram</em></h2>
+                <div class="gold-rule gold-rule-center"></div>
+            </div>
+            <div class="insta-scroll-wrap rv" id="instaWrap">
+                <div class="insta-track" id="instaTrack">
+                    <div class="insta-item"><img src="assets/instagram/insta-01.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-02.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-03.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-04.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-05.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-06.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-07.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-08.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-09.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-10.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-11.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-12.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-13.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-14.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-15.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-01.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-02.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-03.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-04.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-05.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-06.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-07.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-08.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-09.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-10.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-11.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-12.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-13.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-14.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                    <div class="insta-item"><img src="assets/instagram/insta-15.jpg" alt="" loading="lazy" draggable="false"><div class="ig-ov">♡</div></div>
+                </div>
+            </div>
+            <div class="insta-footer rv">
+                <span class="insta-handle">@infinity.unisexsalon</span>
+                <a href="https://instagram.com" target="_blank" class="btn btn-ghost">Follow on Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="wrap">
+            <div class="sh sh-center rv">
+                <div class="eyebrow eyebrow-center">Questions Answered</div>
+                <h2 class="h-display">Frequently <em>Asked</em></h2>
+                <div class="gold-rule gold-rule-center"></div>
+            </div>
+            <div class="faq-cols rv">
+                <div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Do you offer bridal packages?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">Absolutely! Our bridal packages are one of our most sought-after offerings. We provide complete bridal makeovers including HD makeup, hair styling, saree draping assistance, and pre-bridal skincare sessions. We recommend booking 3–6 months in advance.</p></div></div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Which products do you use?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">We exclusively use premium professional brands including L'Oréal Professionnel, Schwarzkopf Professional, Wella Professionals, O·P·I for nails, and Dermalogica &amp; VLCC for skin treatments. No compromises — ever.</p></div></div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">How do I book an appointment?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">You can book via the form on this page (we'll confirm on WhatsApp), call us directly at +91 80876 95569, or message us on WhatsApp anytime. Walk-ins are also welcome depending on availability.</p></div></div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Is parking available?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">Yes, ample free parking is available right outside Royal Arcade. We're easily accessible from both Shikrapur Chowk and Kesnand Road. Auto and cab drop-offs are also very convenient.</p></div></div>
+                </div>
+                <div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">What are your working hours?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">We are open Monday to Saturday from 9:00 AM to 8:00 PM, and Sunday from 10:00 AM to 6:00 PM. We do not close on public holidays — so you can always count on us!</p></div></div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Can I bring style inspiration photos?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">We love it when clients bring reference photos — it helps us understand your vision better! Share Pinterest boards, Instagram saves, or magazine images. Our stylists will advise honestly on what works best for your hair type and face shape.</p></div></div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Do you have a cancellation policy?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">We request at least 4 hours' notice for cancellations or rescheduling. For bridal bookings, a non-refundable advance is required to hold the date. Please call or WhatsApp us if you need to make any changes.</p></div></div>
+                    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Do you offer hair treatments for damaged hair?</span><div class="faq-ico">+</div></div><div class="faq-a"><p class="faq-a-inner">Yes! We specialise in hair restoration treatments including keratin smoothing, protein treatments, Olaplex bond repair, and intensive moisture therapies. Our stylists will assess your hair and recommend the most suitable treatment plan.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT + MAP -->
+    <section id="contact" class="section s-dark">
+        <div class="wrap">
+            <div class="sh sh-center rv">
+                <div class="eyebrow eyebrow-center">Find Us</div>
+                <h2 class="h-display">Visit the <em>Lounge</em></h2>
+                <div class="gold-rule gold-rule-center"></div>
+            </div>
+            <div class="contact-wrap rv">
+                <div class="contact-info">
+                    <div class="eyebrow" style="margin-bottom:28px;">Infinity Unisex Salon</div>
+                    <div class="ci-item"><div class="ci-icon">📍</div><div><div class="ci-lbl">Address</div><div class="ci-val">Shop No. 12, Royal Arcade,<br>Near Shikrapur Chowk,<br>Shikrapur, Pune – 412207</div></div></div>
+                    <div class="ci-item"><div class="ci-icon">📞</div><div><div class="ci-lbl">Phone &amp; WhatsApp</div><div class="ci-val"><a href="tel:+918087695569">+91 80876 95569</a></div></div></div>
+                    <div class="ci-item"><div class="ci-icon">✉️</div><div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:hello@infinityunisexsalon.com">hello@infinityunisexsalon.com</a></div></div></div>
+                    <div class="ci-item"><div class="ci-icon">⏰</div><div><div class="ci-lbl">Working Hours</div><table class="hours-table"><tr><td>Monday – Friday</td><td>9:00 AM – 8:00 PM</td></tr><tr class="today"><td>Saturday</td><td>9:00 AM – 8:00 PM</td></tr><tr><td>Sunday</td><td>10:00 AM – 6:00 PM</td></tr></table></div></div>
+                    <div style="margin-top:32px; display:flex; gap:10px; flex-wrap:wrap;">
+                        <a href="https://wa.me/918087695569" target="_blank" class="btn btn-primary" style="font-size:10px; padding:13px 26px;">💬 WhatsApp Us</a>
+                        <a href="https://maps.google.com?q=Shikrapur,Pune" target="_blank" class="btn btn-ghost" style="font-size:10px; padding:13px 26px;">🗺 Get Directions</a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe title="Infinity Unisex Salon Location" src="https://maps.google.com/maps?q=Shikrapur+Pune+Maharashtra+India&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="wrap">
+            <div class="footer-main">
+                <div>
+                    <span class="ft-logo-name">Infinity</span>
+                    <p class="ft-about">Shikrapur's most trusted luxury beauty destination. Bringing artistry, elegance, and premium care to every client since 2012.</p>
+                    <div class="ft-social">
+                        <a href="#" class="ft-soc" aria-label="Instagram">📸</a>
+                        <a href="#" class="ft-soc" aria-label="Facebook">f</a>
+                        <a href="#" class="ft-soc" aria-label="WhatsApp" style="font-size:16px;">💬</a>
+                        <a href="#" class="ft-soc" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="ft-col-title">Quick Links</div>
+                    <ul class="ft-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#booking">Book Appointment</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="ft-col-title">Our Services</div>
+                    <ul class="ft-links">
+                        <li><a href="#services">Hair Cuts &amp; Styling</a></li>
+                        <li><a href="#services">Hair Color &amp; Highlights</a></li>
+                        <li><a href="#services">Facials &amp; Skin Care</a></li>
+                        <li><a href="#services">Head Spa &amp; Massage</a></li>
+                        <li><a href="#services">Waxing &amp; Threading</a></li>
+                        <li><a href="#services">Makeup &amp; Beauty</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="ft-col-title">Contact</div>
+                    <ul class="ft-links" style="gap:14px;">
+                        <li style="color:var(--muted); font-size:13px; line-height:1.7;">Shop No. 12, Royal Arcade,<br>Shikrapur, Pune – 412207</li>
+                        <li><a href="tel:+918087695569">+91 80876 95569</a></li>
+                        <li><a href="mailto:hello@infinityunisexsalon.com">hello@infinityunisexsalon.com</a></li>
+                        <li style="color:var(--muted); font-size:12px;">Mon–Sat: 9AM–8PM<br>Sun: 10AM–6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="fb-copy">© 2024 <span>Infinity Unisex Salon</span>. All rights reserved.</p>
+                <ul class="fb-links">
+                    <li><a href="docs/privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="docs/terms.html">Terms of Service</a></li>
+                    <li><a href="sitemap.xml">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING ACTION BUTTONS -->
+    <div class="float-stack">
+        <!-- GURU AI Chatbot — logo loads from chatbot/logo/chatbot-logo.png -->
+        <div class="wa-float">
+            <span class="wa-tip">Ask GURU AI</span>
+            <a class="wa-btn chatbot-btn" href="#" aria-label="Open GURU AI chatbot" onclick="return false;">
+                <img src="chatbot/logo/chatbot-logo.png" alt="GURU AI Assistant">
+            </a>
+        </div>
+        <div class="wa-float">
+            <span class="wa-tip">Quick Call</span>
+            <a class="wa-btn call-btn" href="tel:+918087695569" aria-label="Call Infinity Unisex Salon">
+                <div class="call-pulse"></div>
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </a>
+        </div>
+        <div class="wa-float">
+            <span class="wa-tip">Book via WhatsApp</span>
+            <a class="wa-btn" href="https://wa.me/918087695569?text=Hi%21+I'd+like+to+book+an+appointment+at+Infinity+Unisex+Salon." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+                <div class="wa-pulse"></div>
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
